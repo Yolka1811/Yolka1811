@@ -11,6 +11,7 @@ I'm transitioning into data analytics after 15 years of experience in sales oper
 
 ## Portfolio Projects
 📊 [Sales Performance Analysis](https://github.com/Yolka1811/sales-performance-analysis) — revenue & category analysis in PostgreSQL + Power BI
+
 👥 [Customer RFM Analysis](https://github.com/Yolka1811/customer-rfm-analysis) — customer segmentation in SQL, Python & Power BI
 
 ## Currently Learning
